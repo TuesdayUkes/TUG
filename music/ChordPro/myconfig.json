@@ -8,10 +8,10 @@
 {
 	"contents" : [
 		{
-			"fields" : [ "title", "subtitle", "artist" ],
+			"fields" : [ "songindex" ],
 			"line" : "%{title}",
 			"pageno" : "%{page}",
-			"label" : "Contents by Title",
+			"label" : "Table of Contents",
 		"omit"	: false,
 		"template" : "stdtoc"
 	}

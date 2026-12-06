@@ -16,11 +16,10 @@ def generate_timestamp():
 
 def update_v_timestamps_in_content(content):
     """
-    Update v= timestamps in URLs within content.
-    Only updates URLs that contain .pdf and have v= parameters.
+    Update timestamp cache-busters in URLs and add v= to PDFs without one.
     """
-    # Match PDF hrefs as a whole so query parameters and fragments after v= survive.
-    pattern = r'href="([^"]*\.pdf(?:\?[^"#]*)?(?:#[^"]*)?)"'
+    pattern = r'href="([^"]*)"'
+    timestamp_pattern = re.compile(r'\d{4}(?:\.\d{2}){5}\Z')
 
     new_timestamp = generate_timestamp()
     updated_count = 0
@@ -30,30 +29,36 @@ def update_v_timestamps_in_content(content):
         href = match.group(1)
         url, separator, fragment = href.partition('#')
         path, query_separator, query = url.partition('?')
-        if not query_separator or not path.lower().endswith('.pdf'):
-            return match.group(0)
+        is_pdf = path.lower().endswith('.pdf')
 
-        parameters = query.split('&')
-        timestamp_indexes = [
-            index for index, parameter in enumerate(parameters)
-            if parameter.partition('=')[0] == 'v'
-            and parameter.partition('=')[1]
-        ]
-        if not timestamp_indexes:
-            return match.group(0)
+        parameters = re.split(r'&(?:amp;)?', query) if query_separator and query else []
+        timestamp_indexes = []
+        for index, parameter in enumerate(parameters):
+            name, _, value = parameter.partition('=')
+            if name == 'v' and (is_pdf or timestamp_pattern.fullmatch(value)):
+                timestamp_indexes.append(index)
+            elif name == 'cb' and timestamp_pattern.fullmatch(value):
+                timestamp_indexes.append(index)
 
-        old_timestamp = parameters[timestamp_indexes[0]].partition('=')[2]
-        for index in timestamp_indexes:
-            parameters[index] = f'v={new_timestamp}'
+        if timestamp_indexes:
+            old_timestamp = parameters[timestamp_indexes[0]].partition('=')[2]
+            for index in timestamp_indexes:
+                name = parameters[index].partition('=')[0]
+                parameters[index] = f'{name}={new_timestamp}'
+        elif is_pdf:
+            old_timestamp = '(missing)'
+            parameters.append(f'v={new_timestamp}')
+        else:
+            return match.group(0)
 
         print(f"  Updating: {old_timestamp} -> {new_timestamp}")
         updated_count += 1
-        updated_href = f'{path}?{"&".join(parameters)}'
+        separator_text = '&amp;' if '&amp;' in query else '&'
+        updated_href = f'{path}?{separator_text.join(parameters)}'
         if separator:
             updated_href += f'#{fragment}'
         return f'href="{updated_href}"'
     
-    # Replace all v= timestamps in PDF URLs
     updated_content = re.sub(pattern, replace_timestamp, content, flags=re.IGNORECASE)
     
     return updated_content, updated_count

@@ -1,0 +1,93 @@
+{title: I Am a Rock}
+{artist: Paul Simon, 1965}
+{key: C}
+{time: 4/4}
+
+{define: C base-fret 1 frets 0 0 0 3}
+{define: F base-fret 1 frets 2 0 1 0}
+{define: Dm7 base-fret 1 frets 2 2 1 3}
+{define: Em7 base-fret 1 frets 0 2 0 2}
+{define: G7 base-fret 1 frets 0 2 1 2}
+
+Intro / repeating riff:
+{sot}
+   C    F           
+A|-----------------|
+E|------010-010-010|
+C|0--00------------|
+g|0--00-020-020-020| X2
+{eot}
+
+{start_of_verse: Verse 1}
+A winter's [C]day, (riff)
+in a [F]deep and dark De-[C]cember (riff)
+[Dm7]I [G7]am a-[F]lo-o-o-[C]one (2,3,4)
+[Dm7]Gazing from my [Em7]window 
+[Dm7]to the streets be-[Em7]low
+On a [Dm7]freshly fallen 
+[F]silent shroud of [G7]snow
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+[F]I am a [C]rock, [F]I am an [G7]is-[C]land
+{end_of_chorus}
+
+Instrumental break (,=pause):
+[C]////,[F][C][C]////,[F][C][Dm][F],[Dm][C],
+
+{start_of_verse: Verse 2}
+I've [C]built walls (2,3,4,5,6,7,8) 
+a [F]fortress deep and [C]mighty (2,3,4,5,6,7,8)
+That [Dm7]none [G7]may [F]pene-[C]trate (2,3,4)
+I [Dm7]have no need of [Em7]friendship; 
+[Dm7]friendship causes [Em7]pain
+Its [Dm7]laughter and its 
+[F]loving I dis-[G7]dain
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+[F]I am a [C]rock, [F]I am an [G7]is-[C]land
+{end_of_chorus}
+
+Instrumental break (,=pause):
+[C]////,[F][C][C]////,[F][C][Dm][F],[Dm][C],
+
+{start_of_verse: Verse 3}
+Don't [C]talk of love, (2,3,4,5,6,7,8) 
+well I've [F]heard the word be-[C]fore (2,3,4,5,6,7,8) 
+It's [Dm7]sleep-[G7]ing in my [F]memo-[C]ry (2,3,4)
+I [Dm7]won't disturb the [Em7]slumber 
+of [Dm7]feelings that have [Em7]died
+If I [Dm7]never loved I 
+[F]never would have [G7]cried
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+[F]I am a [C]rock, [F]I am an [G7]is-[C]land
+{end_of_chorus}
+
+Instrumental break (,=pause):
+[C]////,[F][C][C]////,[F][C][Dm][F],[Dm][C],
+
+{start_of_verse: Verse 4}
+[C]I have my books (2,3,4,5,6,7,8) 
+and my [F]poetry to pro-[C]tect me (2,3,4,5,6,7,8) 
+I am [Dm7]shield-[G7]ed in my [F]ar-[C]mor (2,3,4)
+[Dm7]Hiding in my [Em7]room, 
+[Dm7]safe within my [Em7]womb
+I [Dm7]touch no one and 
+[F]no one touches [G7]me
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+[F]I am a [C]rock, [F]I am an [G7]is-[C]land
+{end_of_chorus}
+
+Shorter instrumental break (,=pause):
+[C]////,[F][C][C]////,
+{start_of_bridge: Outro}
+And a [Dm7]rock [G7]feels no [C]pain [C][C]
+And an [Dm7]island [G7]never [C]cries 
+{end_of_bridge}
+
+Repeat riff

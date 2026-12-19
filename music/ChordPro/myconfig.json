@@ -406,7 +406,7 @@
 	    },
 	    "chord" : {
 		"description" : "sans bold 12",
-		"color" : "red",
+		"color" : "blue",
 	    },
 	    "comment" : {
 		"description" : "sans 12",

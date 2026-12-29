@@ -1,0 +1,49 @@
+{title: When I Take My Sugar to Tea}
+{subtitle: Phil Doleman | Tenor ukulele (GCEA) | Key of C}
+{composer: Pierre Norman, Sammy Fain, Irving Kahal}
+{key: C}
+# String order (4 to 1): G C E A
+{define: C base-fret 1 frets 0 0 0 3}
+{define: C#dim7 base-fret 1 frets 0 1 0 1}
+{define: G7 base-fret 1 frets 0 2 1 2}
+{define: A7 base-fret 1 frets 0 1 0 0}
+{define: Dm7 base-fret 1 frets 2 2 1 3}
+{define: Fm6 base-fret 1 frets 1 2 1 3}
+{define: C7 base-fret 1 frets 0 0 0 1}
+{define: F base-fret 1 frets 2 0 1 0}
+{define: Bb9 base-fret 1 frets 1 2 1 3}
+{define: D7 base-fret 1 frets 2 2 2 3}
+{define: Ab7 base-fret 1 frets 1 3 2 3}
+{define: F9 base-fret 1 frets 2 3 3 3}
+{define: D9 base-fret 1 frets 2 4 2 3}
+{define: G9 base-fret 1 frets 2 2 1 2}
+
+{start_of_tab}
+|: C C#dim7 | G7      | C C#dim7 | G7          |
+|  A7       | Dm7 Fm6 | C G7     | 1. C G7    :|
+                                 | 2. C C7     |
+|  F        | %       | Bb9      | %           |
+|  C        | D7      | Ab7      | G7          |
+|  C C#dim7 | G7      | C C#dim7 | G7          |
+|  A7       | Dm7 Fm6 | C*       | %           |
+|  F9       | %       | D7       | G7          |
+|  C        | %       ||
+{end_of_tab}
+
+When I [C]take my [C#dim7]sugar to [G7]tea, all the [C]boys are [C#dim7]jealous of [G7]me
+'Cause I [A7]never take her where the [Dm7]gang [Fm6]goes, when I [C]take my [G7]sugar to [C]tea. [G7]
+
+I'm a [C]rowdy [C#dim7]dowdy, that's [G7]me, she's a [C]high-hat [C#dim7]baby, that's [G7]she.
+So I [A7]never take her where the [Dm7]gang [Fm6]goes, when I [C]take my [G7]sugar to [C]tea [C7]
+
+[F]Every Sunday afternoon, [Bb9]we forget about our cares
+[C]Rubbing elbows [D7]at the Ritz, [Ab7]with those million[G7]aires
+
+When I [C]take my [C#dim7]sugar to [G7]tea, I'm as [C]ritzy as [C#dim7]I can [G7]be
+'Cause I [A7]never take her where the [Dm7]gang [Fm6]goes, when I [C]take my sugar, *
+When I [F9]take my sugar, when I [D9]take my [G9]sugar to [C]tea
+
+{comment: * To repeat, sing "when I take my sugar to tea" and use the first ending.}
+{comment: To finish, continue through the last line.}
+# Phil's grid uses D7 and G7. The sung ending uses D9 and G9.
+# phildoleman.co.uk | patreon.com/phildoleman | learntheukulele.co.uk
